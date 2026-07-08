@@ -1,0 +1,6 @@
+{
+  "name": "Pedido de Namoro - Vitória",
+  "description": "Um pedido de namoro especial, interativo e carinhoso para a Vitória feito pelo Matheus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
